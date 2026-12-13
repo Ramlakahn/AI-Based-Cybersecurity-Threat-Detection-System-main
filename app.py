@@ -508,7 +508,7 @@ with st.sidebar:
         <div class="sidebar-brand-card">
             <div>{SVG_ICONS["cyber_shield_logo"]}</div>
             <div>
-                <div style="font-weight:700; font-size:1.05rem; letter-spacing:0.4px; color:#fff;">Shivansh</div>
+                <div style="font-weight:700; font-size:1.05rem; letter-spacing:0.4px; color:#fff;">Shivansh's Phoenix</div>
                 <div style="font-size:0.75rem; color:#94a3b8;">Neural Threat Intelligence System</div>
             </div>
         </div>
